@@ -323,7 +323,7 @@ function IMAHelpDesk({ language, onBack }) {
               aria-label={isPt ? "Ampliar imagem do dashboard" : "Enlarge dashboard image"}
             >
               <img
-                src=`${import.meta.env.BASE_URL}images/ima-helpdesk/dashboard.png`
+                src={`${import.meta.env.BASE_URL}images/ima-helpdesk/dashboard.png`}
                 alt={isPt ? "Dashboard real do IMA Help Desk com indicadores e lista de chamados" : "Real IMA Help Desk dashboard with indicators and ticket list"}
                 loading="lazy"
               />
@@ -352,7 +352,7 @@ function IMAHelpDesk({ language, onBack }) {
                 aria-label={isPt ? "Ampliar imagem da abertura de chamado" : "Enlarge new ticket image"}
               >
                 <img
-                  src=`${import.meta.env.BASE_URL}images/ima-helpdesk/novo-chamado.png`
+                  src={`${import.meta.env.BASE_URL}images/ima-helpdesk/novo-chamado.png`}
                   alt={isPt ? "Tela de abertura de um novo chamado" : "New ticket submission screen"}
                   loading="lazy"
                 />
@@ -380,7 +380,7 @@ function IMAHelpDesk({ language, onBack }) {
                 aria-label={isPt ? "Ampliar imagem dos detalhes do chamado" : "Enlarge ticket details image"}
               >
                 <img
-                  src=`${import.meta.env.BASE_URL}images/ima-helpdesk/detalhes-chamado.png`
+                  src={`${import.meta.env.BASE_URL}images/ima-helpdesk/detalhes-chamado.png`}
                   alt={isPt ? "Tela de detalhes e classificação de um chamado" : "Ticket details and classification screen"}
                   loading="lazy"
                 />
